@@ -5,7 +5,8 @@
       <stop offset="1" stop-color="#4f46e5"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="14" fill="#0f172a"/>
-  <text x="32" y="46" text-anchor="middle" font-size="38" font-weight="800"
-        font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" fill="url(#g)">万</text>
+  <rect width="64" height="64" rx="15" fill="#0b1322"/>
+  <path d="M14 20c5.6-2 11.2-2 16.8 0v25c-5.6-2-11.2-2-16.8 0z" fill="url(#g)"/>
+  <path d="M33.2 20c5.6-2 11.2-2 16.8 0v25c-5.6-2-11.2-2-16.8 0z" fill="url(#g)" opacity=".62"/>
+  <rect x="30.6" y="19" width="2.8" height="28" rx="1.4" fill="#0b1322"/>
 </svg>
